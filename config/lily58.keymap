@@ -1,11 +1,7 @@
-extra1 {
-    status = "reserved";
-};
+#include <../boards/shields/lily58/lily58.keymap>
 
-extra2 {
-    status = "reserved";
-};
-
-extra3 {
-    status = "reserved";
+&{/keymap} {
+    extra1 { status = "reserved"; };
+    extra2 { status = "reserved"; };
+    extra3 { status = "reserved"; };
 };
