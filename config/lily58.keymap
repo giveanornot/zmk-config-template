@@ -5,3 +5,7 @@
     extra2 { status = "reserved"; };
     extra3 { status = "reserved"; };
 };
+
+&soft_off {
+    hold-time-ms = <2000>;
+};
