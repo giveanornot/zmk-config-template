@@ -1,0 +1,3 @@
+name: lily58_pairing_diagnostic
+build:
+  cmake: .
