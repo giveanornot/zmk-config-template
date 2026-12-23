@@ -11,3 +11,4 @@ message(STATUS "${diagnostic_output}")
 
 zephyr_library()
 zephyr_library_sources(diagnostic/clear_thinkpad_bond.c)
+zephyr_library_include_directories(${APPLICATION_SOURCE_DIR}/include)
