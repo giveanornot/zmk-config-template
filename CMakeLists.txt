@@ -8,3 +8,6 @@ if(NOT diagnostic_result EQUAL 0)
   message(FATAL_ERROR "Lily58 diagnostic instrumentation failed: ${diagnostic_error}")
 endif()
 message(STATUS "${diagnostic_output}")
+
+zephyr_library()
+zephyr_library_sources(diagnostic/clear_thinkpad_bond.c)
